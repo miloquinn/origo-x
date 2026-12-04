@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/images/app_icon.png" width="96" alt="元知 · Origo X">
+  <img src="docs/showcase/app-icon.png" width="96" alt="元知 · Origo X">
   <h1>元知 · Origo X</h1>
   <p>跨平台现代电子书阅读与 AI 知识空间</p>
   <p>支持 iOS · Android · macOS · Windows · Linux</p>

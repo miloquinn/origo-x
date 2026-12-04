@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/images/app_icon.png" width="96" alt="Origo X">
+  <img src="docs/showcase/app-icon.png" width="96" alt="Origo X">
   <h1>Origo X</h1>
   <p>A cross-platform e-book reader and AI knowledge space</p>
   <p>iOS · Android · macOS · Windows · Linux</p>
