@@ -1,0 +1,61 @@
+name: Bug Report / 问题反馈
+description: 反馈官方正式版或本地开源版遇到的问题（Bug）
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量提供准确的版本与复现步骤，方便我们快速定位问题。
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 使用版本 / Edition
+      options:
+        - 官方正式版 (Official Release - App Store / Google Play / 官网 / GitHub Releases)
+        - 本地源码编译版 (Local Source Edition)
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台 / Platform
+      options:
+        - iOS
+        - Android
+        - macOS
+        - Windows
+        - Linux
+        - Web
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App 版本号 / App Version
+      description: 例如 v3.2.1+261202005（可在「设置 -> 关于」查看）
+      placeholder: v3.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / Description & Steps to Reproduce
+      placeholder: |
+        1. 打开...
+        2. 点击...
+        3. 出现...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为 / Expected Behavior
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息（设备型号、系统版本、截图或报错日志）/ Additional Context
+    validations:
+      required: false

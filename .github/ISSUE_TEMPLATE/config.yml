@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 官方网站与文档 / Official Website
+    url: https://origox.site
+    about: 查看最新全平台安装包、更新日志与使用文档
+  - name: 权利投诉与合规反馈 / Rights & Complaints
+    url: https://origox.site/zh-CN/complaints
+    about: 提交版权或内容合规反馈
+  - name: 开放书源协议 / ORSP Protocol
+    url: https://github.com/miloquinn/origo-source-protocol
+    about: 查看 Origo Source Protocol (ORSP) 规范与参考实现
