@@ -11,8 +11,8 @@
 
   <p>
     <a href="https://origox.site/en"><strong>Website</strong></a> ·
-    <a href="https://github.com/miloquinn/yuanzhi/releases/latest"><strong>Latest Release</strong></a> ·
-    <a href="https://github.com/miloquinn/yuanzhi/issues"><strong>Issues</strong></a>
+    <a href="https://github.com/miloquinn/origo-x/releases/latest"><strong>Latest Release</strong></a> ·
+    <a href="https://github.com/miloquinn/origo-x/issues"><strong>Issues</strong></a>
   </p>
 </div>
 
@@ -28,7 +28,7 @@
 | **iOS / macOS (App Store)** | Official Apple App Store release | [App Store](https://apps.apple.com/us/app/id6756944051) |
 | **iOS Beta (TestFlight)** | Early access to upcoming features and fixes | [Join TestFlight](https://testflight.apple.com/join/zxGMgZ5X) |
 | **Android (Google Play)** | Official Google Play release | [Google Play](https://play.google.com/store/apps/details?id=com.niki.xxread) |
-| **GitHub Releases** | Android APK · Windows Installer · macOS DMG · Linux | [Releases](https://github.com/miloquinn/yuanzhi/releases/latest) |
+| **GitHub Releases** | Android APK · Windows Installer · macOS DMG · Linux | [Releases](https://github.com/miloquinn/origo-x/releases/latest) |
 
 ---
 
@@ -44,5 +44,5 @@
 ## Support & Feedback
 
 - **Support & Docs**: [origox.site/en/support](https://origox.site/en/support)
-- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/miloquinn/yuanzhi/issues)
+- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/miloquinn/origo-x/issues)
 - **Rights & Complaints**: [origox.site/en/complaints](https://origox.site/en/complaints)

@@ -11,8 +11,8 @@
 
   <p>
     <a href="https://origox.site/"><strong>官方网站</strong></a> ·
-    <a href="https://github.com/miloquinn/yuanzhi/releases/latest"><strong>下载最新版</strong></a> ·
-    <a href="https://github.com/miloquinn/yuanzhi/issues"><strong>问题反馈</strong></a>
+    <a href="https://github.com/miloquinn/origo-x/releases/latest"><strong>下载最新版</strong></a> ·
+    <a href="https://github.com/miloquinn/origo-x/issues"><strong>问题反馈</strong></a>
   </p>
 </div>
 
@@ -28,7 +28,7 @@
 | **iOS / macOS (App Store)** | 苹果官方商店正式版，支持多端同步与原生订阅 | [App Store](https://apps.apple.com/us/app/id6756944051) |
 | **iOS 公测版 (TestFlight)** | 抢先体验新功能与稳定性更新 | [加入 TestFlight](https://testflight.apple.com/join/zxGMgZ5X) |
 | **Android (Google Play)** | Google Play 官方商店发行版 | [Google Play](https://play.google.com/store/apps/details?id=com.niki.xxread) |
-| **GitHub Releases** | Android APK · Windows 安装包 · macOS DMG · Linux | [Releases](https://github.com/miloquinn/yuanzhi/releases/latest) |
+| **GitHub Releases** | Android APK · Windows 安装包 · macOS DMG · Linux | [Releases](https://github.com/miloquinn/origo-x/releases/latest) |
 
 ---
 
@@ -44,5 +44,5 @@
 ## 支持与反馈
 
 - **官方文档与帮助**：[origox.site/zh-CN/support](https://origox.site/zh-CN/support)
-- **问题反馈与建议**：[GitHub Issues](https://github.com/miloquinn/yuanzhi/issues)
+- **问题反馈与建议**：[GitHub Issues](https://github.com/miloquinn/origo-x/issues)
 - **权利报告与投诉**：[origox.site/zh-CN/complaints](https://origox.site/zh-CN/complaints)
